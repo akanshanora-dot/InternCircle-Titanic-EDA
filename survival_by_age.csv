@@ -1,0 +1,6 @@
+Age_Group,Passengers,Survival_Rate
+Child (0-12),69,57.97
+Teen (13-18),70,42.86
+Adult (19-35),535,35.33
+Middle-aged (36-60),195,40.0
+Senior (60+),22,22.73
